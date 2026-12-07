@@ -17,7 +17,7 @@ gem "rackup", "~> 2.3"
 gem "ruby_llm", "~> 2.2"
 gem "schematist", "~> 1.1"
 gem "rushover", "~> 0.3.0"
-gem "sequel", "~> 5.110"
+gem "sequel", "~> 5.111"
 gem "sinatra", "~> 4.2"
 
 group :test do
