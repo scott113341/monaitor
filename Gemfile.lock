@@ -36,11 +36,11 @@ GEM
       json
     crass (1.0.8)
     diff-lcs (1.6.2)
-    domain_name (0.7.20261117)
+    domain_name (0.7.20261223)
     dotenv (3.2.0)
     drb (2.2.3)
     erubi (1.13.1)
-    faraday (2.15.1)
+    faraday (2.17.0)
       faraday-net_http (>= 2.0, < 3.6)
       json
       logger
@@ -54,7 +54,7 @@ GEM
     fiber-local (1.1.0)
       fiber-storage
     fiber-storage (1.0.1)
-    http (6.0.5)
+    http (6.0.7)
       http-cookie (~> 1.0)
       llhttp (~> 0.6.1)
     http-accept (1.7.0)
@@ -63,7 +63,7 @@ GEM
     i18n (1.15.2)
       concurrent-ruby (~> 1.0)
     io-event (1.22.0)
-    json (3.1.0)
+    json (3.3.2)
     language_server-protocol (3.17.0.6)
     lint_roller (1.1.0)
     llhttp (0.6.3)
@@ -82,13 +82,13 @@ GEM
       prism (>= 1.5, < 3)
     multipart-post (2.4.1)
     mustermann (3.1.1)
-    net-http (0.10.0)
+    net-http (0.11.1)
       net-protocol (>= 0.3.0)
       uri (>= 0.11.1)
     net-protocol (0.4.0)
       timeout
     netrc (0.11.0)
-    nio4r (2.7.5)
+    nio4r (2.8.1)
     nokogiri (1.19.7)
       mini_portile2 (~> 2.8.2)
       racc (~> 1.4)
@@ -112,7 +112,7 @@ GEM
       concurrent-ruby (>= 1.1.6)
       mime-types (>= 3.0)
     prism (1.9.0)
-    puma (8.2.0)
+    puma (8.2.1)
       nio4r (~> 2.0)
     racc (1.8.1)
     rack (3.2.9)
@@ -171,7 +171,7 @@ GEM
       rubocop (>= 1.75.0, < 2.0)
       rubocop-ast (>= 1.47.1, < 2.0)
     ruby-progressbar (1.13.0)
-    ruby_llm (2.2.3)
+    ruby_llm (2.3.0)
       base64
       faraday (>= 1.10.0, != 2.0.0)
       faraday-multipart (>= 1)
@@ -215,8 +215,8 @@ GEM
     unicode-display_width (3.3.0)
       unicode-emoji (~> 4.3)
     unicode-emoji (4.3.0)
-    uri (1.1.2)
-    zeitwerk (2.8.3)
+    uri (1.1.4)
+    zeitwerk (2.8.4)
 
 PLATFORMS
   arm64-darwin-25
@@ -235,7 +235,7 @@ DEPENDENCIES
   puma (~> 8.2)
   rackup (~> 2.3)
   rspec (~> 3.13)
-  ruby_llm (~> 2.2)
+  ruby_llm (~> 2.3)
   rushover (~> 0.3.0)
   schematist (~> 1.1)
   sequel (~> 5.111)
